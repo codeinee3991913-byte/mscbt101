@@ -1,0 +1,4 @@
+discord.py[voice]>=2.4,<3
+yt-dlp[default]
+spotipy>=2.24
+imageio-ffmpeg
